@@ -1,0 +1,175 @@
+@font-face {
+  font-family: "Cursive";
+  src: url("./encina-script-font/EncinaScript2PersonalUse-R2Le.ttf");
+  font-weight: 400;
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body, html{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-image: url('https://i.pinimg.com/736x/2d/b1/4c/2db14cb2df9949b04e592ff17ab7112c.jpg');
+    background-size: 75%;
+    background-position: left;
+    background-repeat: no-repeat;
+}
+
+.parent{
+    height: 30%;
+    width: 100%;
+    position: absolute;
+    top: 70%;
+    display: flex;
+    padding: 10px;
+    border-radius: 6px;
+    background: linear-gradient(
+        to bottom,
+        #1a1a1a,
+        #000000
+    );
+}
+
+
+.whiteBtn{
+    position: relative;
+    height: 100%;
+    flex: 1;
+    background-color: #f2f2f2;
+    border: 1px solid #cfcfcf;
+    border-radius: 3px;
+    overflow: visible;
+    z-index: 1;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.35);
+    background: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        #f1f1f1 60%,
+        #e6e6e6 100%
+    );
+}
+
+h1, h2, .plus, .shift{
+    opacity: 0.6;
+}
+
+h1{
+    position: absolute;
+    left: 50%;
+    top: 10%;
+    font-weight: none;
+    transform: translateX(-50%);
+    font-size: 13px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.blackBtn{
+    height: 60%;
+    position: absolute;
+    z-index: 40;
+    left: -24%;        
+    top: -0.9px;  
+    border-bottom-left-radius: 3px;
+    border-bottom-right-radius: 3px;
+    width: 50%;
+    background-color: #0a0a0a;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.6);
+    background: linear-gradient(
+        to bottom,
+        #1a1a1a 0%,
+        #000000 100%
+    );
+}
+
+h2{
+    color: #d1d1d1;
+    font-size: 13px;
+    position: absolute;
+    left: 50%;
+    top: 10%; 
+    transform: translateX(-50%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.shift{
+    color: #d1d1d1;
+    font-size: 13px;
+    position: absolute;
+    left: 50%;
+    top: 40%; 
+    transform: translateX(-50%);
+}
+
+.plus{
+    color: #d1d1d1;
+    font-size: 13px;
+    position: absolute;
+    left: 50%;
+    top: 25%; 
+    font-weight: bold;
+    transform: translateX(-50%);
+}
+
+.whiteBtn,
+.blackBtn {
+    user-select: none;
+    cursor: pointer;
+}
+
+.whiteBtn.pressed {
+    background: linear-gradient(
+        to bottom,
+        #eaeaea 0%,
+        #dddddd 100%
+    );
+    box-shadow:
+        inset 0 2px 6px rgba(0,0,0,0.2);   
+}
+
+.blackBtn.pressed {
+    transform: translateY(3px);
+    background: linear-gradient(
+        to bottom,
+        #000000 0%,
+        #111111 100%
+    );
+    box-shadow:
+        inset 0 2px 6px rgba(0,0,0,0.8);
+}
+
+.rightText{
+    position: absolute;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: right;
+    color: #111;
+}
+
+.pianoName{
+    font-size: 84px;
+    letter-spacing: 6px;
+    font-weight: 550;
+
+    font-family: "Cursive";
+
+    margin: 0;
+}
+
+.pianoSub{
+    margin-top: 12px;
+    font-size: 14px;
+    opacity: 0.55;
+    letter-spacing: 1px;
+}
+
